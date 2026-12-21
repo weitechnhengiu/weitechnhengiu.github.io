@@ -1,0 +1,994 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>综合缴清_欠费一次缴清流程_综合缴清办理指南</title>
+<meta name="description" content="综合缴清是欠费一次结清的一站式服务，本文整理综合缴清适用情形、办理流程、材料清单、费用构成与常见问答，帮助你高效完成综合缴清。">
+<meta name="keywords" content="综合缴清,欠费一次性缴清,综合缴清办理,综合缴清流程,综合缴清材料">
+<link rel="canonical" href="https://www.zonghejiaoqing.example/">
+<meta property="og:title" content="综合缴清_欠费一次缴清流程_综合缴清办理指南">
+<meta property="og:description" content="综合缴清是欠费一次结清的一站式服务，本文整理综合缴清适用情形、办理流程、材料清单、费用构成与常见问答。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f5c6b;
+  --brand-2:#127a86;
+  --brand-3:#0b4652;
+  --accent:#e08a3c;
+  --accent-2:#c96b1e;
+  --ink:#16222a;
+  --ink-2:#3c4e59;
+  --muted:#6d8090;
+  --line:#d8e3e8;
+  --bg:#f5f9fa;
+  --bg-2:#eaf2f5;
+  --card:#ffffff;
+  --ok:#1e8a5f;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(15,92,107,.10);
+  --shadow-lg:0 18px 46px rgba(15,92,107,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{color:var(--accent-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+h1,h2,h3,h4{line-height:1.35;color:var(--brand-3);margin:0 0 .6em}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.08rem,1.8vw,1.22rem)}
+p{margin:0 0 1em;color:var(--ink-2)}
+ul{margin:0 0 1em;padding-left:1.15em;color:var(--ink-2)}
+li{margin-bottom:.35em}
+
+/* ---------- 顶部条 ---------- */
+.topbar{background:var(--brand-3);color:#cfe6ea;font-size:.82rem}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;justify-content:space-between;padding:.5rem 0}
+.topbar span{display:inline-flex;align-items:center;gap:.4rem}
+
+/* ---------- 页头 ---------- */
+header.site{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-3);letter-spacing:.5px;flex:0 0 auto}
+.logo .mark{width:2.1rem;height:2.1rem;border-radius:9px;background:linear-gradient(135deg,var(--brand-2),var(--brand-3));display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:700;box-shadow:var(--shadow)}
+.nav-links{display:flex;gap:.15rem;margin-left:auto;flex-wrap:wrap}
+.nav-links a{padding:.42rem .72rem;border-radius:999px;color:var(--ink-2);font-size:.94rem;font-weight:600}
+.nav-links a:hover{background:var(--bg-2);color:var(--brand-3)}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search{display:flex;align-items:center;gap:.3rem;border:1px solid var(--line);border-radius:999px;padding:.18rem .25rem .18rem .75rem;background:#fff}
+.search input{border:0;outline:0;font-size:.9rem;width:9.5rem;color:var(--ink);background:transparent}
+.search button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.36rem .8rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.search button:hover{background:var(--brand-2)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:2.6rem;height:2.35rem;cursor:pointer;position:relative}
+.burger span{position:absolute;left:50%;transform:translateX(-50%);width:1.15rem;height:2px;background:var(--brand-3);border-radius:2px;transition:.25s}
+.burger span:nth-child(1){top:8px}.burger span:nth-child(2){top:15px}.burger span:nth-child(3){top:22px}
+.burger[aria-expanded="true"] span:nth-child(1){top:15px;transform:translateX(-50%) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){top:15px;transform:translateX(-50%) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#0b4652 0%,#0f5c6b 46%,#127a86 100%);color:#eaf6f8}
+.hero::after{content:"";position:absolute;inset:auto -10% -40% auto;width:60vw;height:60vw;background:radial-gradient(circle,rgba(224,138,60,.35),transparent 62%);border-radius:50%;pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:3.6rem 0 3.8rem}
+.hero h1{color:#fff;font-size:clamp(1.85rem,4.2vw,3rem);margin-bottom:.5em;letter-spacing:.3px}
+.hero h1 em{font-style:normal;color:#ffd9b0}
+.hero p.lead{color:#c9e6ea;font-size:clamp(1rem,1.5vw,1.12rem);max-width:34em}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.4rem 0 1.8rem}
+.hero-badges span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.26);padding:.3rem .85rem;border-radius:999px;font-size:.86rem;color:#e8f6f8}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.96rem;border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--accent);color:#2a1a08;box-shadow:0 10px 24px rgba(224,138,60,.34)}
+.btn-primary:hover{background:#f0a052;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#eaf6f8;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid rgba(255,255,255,.28)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;background:linear-gradient(transparent,rgba(6,42,50,.88));color:#e9f6f8;font-size:.82rem;padding:1.4rem .95rem .7rem}
+
+/* ---------- 统计 ---------- */
+.stats{background:var(--card);border-bottom:1px solid var(--line)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0}
+.stat{text-align:center;padding:.6rem .4rem;border-right:1px dashed var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.75rem);color:var(--brand);font-weight:800}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* ---------- 通用 section ---------- */
+section{padding:3.2rem 0}
+.sec-head{max-width:52em;margin-bottom:1.9rem}
+.sec-head .kicker{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;color:var(--accent-2);text-transform:uppercase;margin-bottom:.45rem}
+.sec-head p{font-size:1.02rem}
+.alt{background:var(--bg-2)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{display:grid;gap:1.15rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#b9d6dc}
+.card .ico{width:2.6rem;height:2.6rem;border-radius:11px;background:linear-gradient(135deg,#e3f1f3,#c7e3e8);display:grid;place-items:center;color:var(--brand-3);font-weight:800;margin-bottom:.8rem}
+.card h3{margin-bottom:.4em}
+.card p{font-size:.95rem;margin-bottom:0}
+.card .tags{margin-top:.9rem;display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{font-size:.75rem;background:var(--bg-2);color:var(--brand-3);border-radius:999px;padding:.16rem .6rem;border:1px solid #dbe9ec}
+
+/* ---------- 流程时间线 ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.2rem 1.25rem;box-shadow:var(--shadow);transition:transform .2s ease}
+.step:hover{transform:translateY(-4px)}
+.step::before{counter-increment:step;content:counter(step);position:absolute;top:-14px;left:1.1rem;width:2.1rem;height:2.1rem;border-radius:50%;background:var(--brand);color:#fff;display:grid;place-items:center;font-weight:800;font-size:.92rem;box-shadow:0 6px 14px rgba(15,92,107,.35)}
+.step h3{font-size:1rem;margin:0 0 .4em}
+.step p{font-size:.92rem;margin:0}
+
+/* ---------- 材料清单 ---------- */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.figure{border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line)}
+.figure img{width:100%;aspect-ratio:5/4;object-fit:cover}
+.list-check{list-style:none;padding:0;margin:0}
+.list-check li{position:relative;padding-left:1.9rem;margin-bottom:.7em;color:var(--ink-2)}
+.list-check li::before{content:"✓";position:absolute;left:0;top:0;width:1.35rem;height:1.35rem;border-radius:50%;background:#dff1e9;color:var(--ok);display:grid;place-items:center;font-size:.8rem;font-weight:800}
+
+/* ---------- 费用表 ---------- */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.94rem}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--brand-3);color:#eaf6f8;font-weight:700;font-size:.9rem;letter-spacing:.02em}
+tbody tr:nth-child(even){background:#f8fbfc}
+tbody tr:hover{background:#eef6f8}
+td:last-child{color:var(--accent-2);font-weight:700}
+
+/* ---------- 筛选与条目标题 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.36rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-3)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.hint{font-size:.86rem;color:var(--muted);margin-left:auto}
+
+.article-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease}
+.article-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.article-card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden}
+.article-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.article-card:hover .thumb img{transform:scale(1.06)}
+.article-card .badge{position:absolute;top:.7rem;left:.7rem;background:rgba(11,70,82,.88);color:#eaf6f8;font-size:.75rem;padding:.18rem .65rem;border-radius:999px}
+.article-card .body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.article-card h3{font-size:1.05rem;margin:0}
+.article-card p{font-size:.92rem;margin:0}
+.article-card .meta{display:flex;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.4rem;align-items:center}
+.actions{display:flex;gap:.45rem;margin-top:.7rem;flex-wrap:wrap}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .78rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:.18s}
+.act:hover{border-color:var(--brand-2);color:var(--brand-3);background:#f2f9fa}
+.act.liked{background:#fdefe2;border-color:#f0b681;color:var(--accent-2);font-weight:700}
+.act.saved{background:#e4f4ec;border-color:#9fd5bd;color:var(--ok);font-weight:700}
+.empty{grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdfe}
+
+/* ---------- 评论 ---------- */
+.comments{display:grid;gap:1rem}
+.comment{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:12px;padding:1rem 1.15rem;box-shadow:0 4px 14px rgba(15,92,107,.07)}
+.comment .who{display:flex;align-items:center;gap:.6rem;margin-bottom:.35rem;flex-wrap:wrap}
+.avatar{width:2rem;height:2rem;border-radius:50%;background:linear-gradient(135deg,#cfe6ea,#8fc3cc);color:#0b4652;display:grid;place-items:center;font-weight:800;font-size:.82rem}
+.comment .who b{font-size:.93rem;color:var(--brand-3)}
+.comment .who time{font-size:.78rem;color:var(--muted)}
+.comment p{margin:0 0 .55rem;font-size:.94rem}
+.reply-link{border:0;background:transparent;color:var(--brand-2);font-size:.83rem;cursor:pointer;padding:0;font-weight:700}
+.reply-link:hover{color:var(--accent-2)}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.05rem;box-shadow:0 4px 14px rgba(15,92,107,.06)}
+details[open]{border-color:#b9d6dc;box-shadow:var(--shadow)}
+summary{list-style:none;cursor:pointer;padding:.85rem 0;font-weight:700;color:var(--brand-3);display:flex;justify-content:space-between;align-items:center;gap:1rem;font-size:.99rem}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";color:var(--accent-2);font-weight:800;font-size:1.05rem;transition:transform .2s}
+details[open] summary::after{content:"－";transform:rotate(180deg)}
+details p{font-size:.94rem;margin:0 0 .95rem}
+
+/* ---------- 咨询表单 ---------- */
+.consult{background:linear-gradient(140deg,#0b4652,#127a86);color:#eaf6f8;border-radius:22px;padding:2.2rem 2rem;box-shadow:var(--shadow-lg);display:grid;grid-template-columns:1fr .9fr;gap:2rem;align-items:center}
+.consult h2{color:#fff}
+.consult p{color:#c9e6ea}
+.form{display:grid;gap:.7rem;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:16px;padding:1.2rem}
+.form label{font-size:.85rem;color:#dceff3;font-weight:600}
+.form input,.form select{width:100%;border-radius:10px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.94);padding:.6rem .75rem;font-size:.92rem;color:var(--ink);font-family:inherit}
+.form .btn-primary{width:100%}
+.form-msg{font-size:.86rem;color:#ffe1c2;min-height:1.2em}
+
+/* ---------- 页脚 ---------- */
+footer{background:#0a3a44;color:#b9d6dc;padding:2.6rem 0 1.4rem;margin-top:0}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1.1fr;gap:1.8rem}
+footer h4{color:#eaf6f8;font-size:.98rem;margin-bottom:.8rem}
+footer p,footer li{color:#a9c6cd;font-size:.9rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer a{color:#cfe6ea}
+footer a:hover{color:#ffd9b0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;font-size:.82rem;color:#8fb0b8}
+
+/* ---------- 浮动按钮 ---------- */
+.to-top{position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.25s;z-index:70}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent-2);transform:translateY(-3px)}
+
+/* ---------- Toast ---------- */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);background:#0b4652;color:#eaf6f8;padding:.66rem 1.25rem;border-radius:999px;font-size:.9rem;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:90}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- 动画 ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem;padding:2.8rem 0 3rem}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr}
+  .consult{grid-template-columns:1fr}
+  footer .wrap{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .topbar .wrap{justify-content:flex-start}
+  .burger{display:block;margin-left:auto}
+  .nav{flex-wrap:wrap}
+  .nav-links{display:none;order:3;width:100%;flex-direction:column;gap:.25rem;padding:.6rem 0;border-top:1px solid var(--line);margin-top:.5rem}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.6rem .8rem;border-radius:10px}
+  .nav-tools{order:2;margin-left:auto;display:none}
+  .nav-tools.open{display:flex;width:100%;order:4;padding-bottom:.6rem}
+  .search{width:100%}
+  .search input{width:100%;flex:1}
+  section{padding:2.4rem 0}
+  .g-3,.g-2{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  footer .wrap{grid-template-columns:1fr}
+  body{font-size:.98rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+  .reveal{opacity:1;transform:none}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>综合缴清服务台 · 一站式欠费结清</span>
+    <span>更新时间：2026-12-03 · 全年无休受理</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="综合缴清主页">
+      <span class="mark">缴</span>综合缴清
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#overview" class="active">概览</a>
+      <a href="#scene">适用情形</a>
+      <a href="#flow">办理流程</a>
+      <a href="#materials">材料清单</a>
+      <a href="#fees">费用构成</a>
+      <a href="#cases">办理案例</a>
+      <a href="#faq">常见问答</a>
+      <a href="#consult">在线咨询</a>
+    </nav>
+    <div class="nav-tools" id="navTools">
+      <form class="search" role="search" onsubmit="return doSearch(event)">
+        <label for="searchInput" style="position:absolute;left:-9999px">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索情形、材料、费用…" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="wrap">
+      <div>
+        <h1>综合缴清：把多笔<em>欠费一次结清</em>的规范化服务</h1>
+        <p class="lead">当水、电、燃气、物业、通信与停车等多项费用同时存在未结记录，逐笔处理往往耗时且口径不一。综合缴清以统一受理、统一核算、统一凭证的方式，将分散的欠费合并为一张清晰的结算清单，让结清这件事变得可预期、可追溯、可验证。</p>
+        <div class="hero-badges">
+          <span>一次受理 · 多项合并</span>
+          <span>费用明细透明</span>
+          <span>电子凭证可查</span>
+          <span>线上预约 · 线下核验</span>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#flow">查看综合缴清流程</a>
+          <a class="btn btn-ghost" href="#consult">预约综合缴清顾问</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=70" alt="工作人员在柜台核对综合缴清结算清单与缴费凭证" loading="eager">
+        <figcaption>综合缴清受理窗口：核对历史账单、确认合并明细、生成一次性结清凭证。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ========== 数据条 ========== -->
+  <div class="stats">
+    <div class="wrap">
+      <div class="stat"><b>6 类</b><span>可合并费用类型</span></div>
+      <div class="stat"><b>48 小时</b><span>常规综合缴清核销时效</span></div>
+      <div class="stat"><b>100%</b><span>费用明细逐项列示</span></div>
+      <div class="stat"><b>0 次</b><span>重复往返跑腿</span></div>
+    </div>
+  </div>
+
+  <!-- ========== 概览 ========== -->
+  <section id="overview" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Overview</span>
+        <h2>什么是综合缴清，它解决什么问题</h2>
+        <p>综合缴清不是简单的“一次性付款”，而是把多账户、多期间、多规则下的欠费记录，按照统一口径重新归集、复核并确认。它适用于费用来源分散、扣款渠道不一、历史账期交叠的情况。相比逐笔结清，综合缴清的优势在于口径统一、时点统一与凭证统一：同一份结算清单覆盖全部待结项目，一次缴纳完成全部核销，后续凭证也可在同一个入口查询。</p>
+        <p>在实际场景中，很多人误以为只要把钱交了就代表结清完成。事实上，费项之间的核算规则不同，有的按天计费、有的按周期计费、有的包含调价差额，若不先做合并核算，很容易出现“交完仍有余额”“缴清后又产生欠费”的误解。综合缴清的核心工作，正是在付款之前把所有差异梳理清楚。</p>
+      </div>
+      <div class="grid g-3">
+        <div class="card">
+          <div class="ico">合</div>
+          <h3>多费项合并受理</h3>
+          <p>把分散在不同账单里的待结费用归集到一张清单，避免逐项处理时遗漏账期或重复缴纳。合并清单会标明每一项的来源、期间与核算依据。</p>
+          <div class="tags"><span class="tag">合并核算</span><span class="tag">账期对齐</span></div>
+        </div>
+        <div class="card">
+          <div class="ico">核</div>
+          <h3>明细逐项复核</h3>
+          <p>在付款前完成金额、计费周期与优惠抵扣的复核，任何存在争议的条目都会单独标注，由顾问现场说明或提交后台核查后再确认。</p>
+          <div class="tags"><span class="tag">费用复核</span><span class="tag">争议标注</span></div>
+        </div>
+        <div class="card">
+          <div class="ico">证</div>
+          <h3>统一凭证归档</h3>
+          <p>结清完成后生成统一电子凭证，包含结清时点、覆盖范围与核销状态，可作为后续办理业务、开具证明或内部报账的依据。</p>
+          <div class="tags"><span class="tag">电子凭证</span><span class="tag">状态可查</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 适用情形 ========== -->
+  <section id="scene" class="alt reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Scenarios</span>
+        <h2>哪些情况适合走综合缴清</h2>
+        <p>并不是所有欠费都必须走综合缴清。判断标准通常有三条：待结项目是否超过两项、是否涉及不同计费规则、是否需要在短时间内取得统一凭证。符合其中任意两条，走综合缴清会更省时也更稳妥。</p>
+      </div>
+      <div class="grid g-3">
+        <div class="card">
+          <div class="ico">01</div>
+          <h3>结清后需办理过户</h3>
+          <p>房屋交易、租赁交接或账户变更时，往往要求原账户全部欠费结清。综合缴清可一次性覆盖水电燃气与物业等多项，避免过户现场被单项欠费卡住进度。</p>
+        </div>
+        <div class="card">
+          <div class="ico">02</div>
+          <h3>跨年度欠费归集</h3>
+          <p>长期未处理的欠费可能横跨多个结算年度，费项之间存在调价差额。综合缴清会按期间顺序逐段核算，输出一段式结清结果，便于确认最终状态。</p>
+        </div>
+        <div class="card">
+          <div class="ico">03</div>
+          <h3>多账户同一责任人</h3>
+          <p>同一责任人名下存在多个户号时，逐个登录逐个缴费的效率很低。综合缴清支持按责任人维度归集，一次提交全部完成核销。</p>
+        </div>
+        <div class="card">
+          <div class="ico">04</div>
+          <h3>单位统一报账</h3>
+          <p>企业或机构需要把多笔零散费用合并成一次支付记录时，综合缴清能提供统一清单与凭证，减少报销环节的逐笔核对工作。</p>
+        </div>
+        <div class="card">
+          <div class="ico">05</div>
+          <h3>争议费用集中处理</h3>
+          <p>对部分条目金额有疑问时，可以先做合并归集，把无争议部分与争议部分分开标注，再决定是否先行结清无争议项目。</p>
+        </div>
+        <div class="card">
+          <div class="ico">06</div>
+          <h3>信用修复前置</h3>
+          <p>部分信用类业务要求先行结清历史欠费。综合缴清可提供带时点的结清凭证，作为后续说明材料的一部分。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 办理流程 ========== -->
+  <section id="flow" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Process</span>
+        <h2>综合缴清的四步标准流程</h2>
+        <p>综合缴清按照“归集—复核—确认—核销”的顺序推进。每一步都有明确的输出结果，任何一步出现异常都会在当前环节停住，而不是留到付款之后才发现问题。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>归集待结项目</h3>
+          <p>提交账户信息后，服务台按户号与责任人维度拉取全部未结记录，形成初步合并清单。此阶段会核对账户是否一致、是否存在重复登记。</p>
+        </div>
+        <div class="step">
+          <h3>逐项复核核算</h3>
+          <p>对清单中每一条费用核对计费期间、单价与抵扣项。存在调价差额或优惠抵扣的条目单独列示，确保最终金额与规则一致。</p>
+        </div>
+        <div class="step">
+          <h3>确认并一次支付</h3>
+          <p>确认清单无误后，通过线上或线下渠道完成一次支付。支付记录与合并清单一一对应，避免出现部分到账、部分未核销的情况。</p>
+        </div>
+        <div class="step">
+          <h3>核销与凭证交付</h3>
+          <p>款项到账后逐项核销，状态更新为已结清，并生成统一电子凭证。常规时效为 48 小时内完成全部核销。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 材料清单 ========== -->
+  <section id="materials" class="alt reveal">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <span class="kicker">Materials</span>
+          <h2>办理综合缴清需要准备什么</h2>
+          <p>材料准备是否齐全，直接决定综合缴清能否一次受理完成。个人办理与单位办理在材料要求上存在差异，建议在提交前先按照下列清单自查一遍，避免因为一项缺失而反复补件。</p>
+          <h3>个人办理基础材料</h3>
+          <ul class="list-check">
+            <li>本人有效身份证件，用于责任人与账户身份的一致性核对</li>
+            <li>需结清的户号清单，包含账户编号与对应服务类型</li>
+            <li>最近一期账单或扣费记录，用于界定欠费的起始期间</li>
+            <li>支付方式信息，支持线上支付渠道与线下窗口缴费</li>
+          </ul>
+          <h3>单位办理补充材料</h3>
+          <ul class="list-check">
+            <li>单位证照副本以及经办人身份证明文件</li>
+            <li>授权委托材料，明确经办人办理综合缴清的权限范围</li>
+            <li>账户清单与拟结清期间说明，便于批量归集</li>
+            <li>开票信息，用于后续统一凭证的抬头与内容开具</li>
+          </ul>
+        </div>
+        <figure class="figure">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=1100&q=70" alt="办理综合缴清时摊开的身份证件、账单明细与签字确认单" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 费用构成 ========== -->
+  <section id="fees" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Fees</span>
+        <h2>综合缴清的费用构成怎么看</h2>
+        <p>综合缴清的金额不是简单相加，而是由本金部分、调整部分与票据相关部分共同组成。理解每一类构成的来源，能帮助你在确认清单时快速判断哪些条目属于常规项目，哪些需要额外说明。</p>
+      </div>
+      <div class="table-scroll">
+        <table>
+          <caption style="caption-side:bottom;text-align:left;padding:.7rem 1rem;font-size:.84rem;color:var(--muted)">说明：下表为综合缴清常见费用构成示意，具体金额以实际账单核算结果为准。</caption>
+          <thead>
+            <tr>
+              <th scope="col">构成项目</th>
+              <th scope="col">说明</th>
+              <th scope="col">是否可调整</th>
+              <th scope="col">处理方式</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>应结本金</td>
+              <td>各账期内实际产生的待结金额合计</td>
+              <td>按实际使用量核算</td>
+              <td>逐期复核后确认</td>
+            </tr>
+            <tr>
+              <td>调价差额</td>
+              <td>跨期结算中因计价标准变化产生的差额</td>
+              <td>依规则计算</td>
+              <td>单独列示并说明</td>
+            </tr>
+            <tr>
+              <td>优惠抵扣</td>
+              <td>符合条件的减免或活动抵扣部分</td>
+              <td>可核减</td>
+              <td>核对凭证后抵扣</td>
+            </tr>
+            <tr>
+              <td>争议条目</td>
+              <td>金额或期间存在疑问的待确认项目</td>
+              <td>暂不结清</td>
+              <td>标注后单独核查</td>
+            </tr>
+            <tr>
+              <td>票据相关费用</td>
+              <td>开具统一凭证产生的必要费用</td>
+              <td>依实际发生</td>
+              <td>随结清凭证一并出具</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:1.2rem">在确认清单时，建议重点关注三处：一是期间是否连续、有无遗漏的中间账期；二是优惠抵扣是否已经正确反映到最终金额；三是争议条目是否被清晰区分。综合缴清的价值，恰恰体现在付款前把这些细节约定清楚。</p>
+    </div>
+  </section>
+
+  <!-- ========== 办理案例（可筛选） ========== -->
+  <section id="cases" class="alt reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Cases</span>
+        <h2>真实场景下的综合缴清办理案例</h2>
+        <p>不同场景对综合缴清的要求各不相同。下面按类型整理了常见案例，可点击标签进行筛选，查看对应的处理要点与注意事项。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="案例类型筛选">
+        <button class="chip active" data-filter="all">全部案例</button>
+        <button class="chip" data-filter="home">房产交易</button>
+        <button class="chip" data-filter="lease">租赁交接</button>
+        <button class="chip" data-filter="biz">企业报账</button>
+        <button class="chip" data-filter="year">跨年归集</button>
+        <span class="hint" id="filterHint">共 4 条案例</span>
+      </div>
+
+      <div class="grid g-2" id="caseGrid">
+        <article class="article-card reveal" data-cat="home">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?auto=format&fit=crop&w=900&q=70" alt="房产交易过户前核对综合缴清结算清单的场景" loading="lazy">
+            <span class="badge">房产交易</span>
+          </div>
+          <div class="body">
+            <h3>过户前的多费项一次性结清</h3>
+            <p>交易双方约定在过户当日完成全部欠费结清。服务台提前归集水电燃气与物业四项待结记录，逐项核对账期连续性，现场一次支付完成全部核销，避免了因单项欠费导致过户流程中断。</p>
+            <div class="meta">
+              <span>处理时长：约 3 小时</span><span>涉及费项：4 项</span>
+            </div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <b class="num">28</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制说明</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card reveal" data-cat="lease">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=900&q=70" alt="租赁退租交接时核对综合缴清账期的场景" loading="lazy">
+            <span class="badge">租赁交接</span>
+          </div>
+          <div class="body">
+            <h3>退租交接的账期划分争议处理</h3>
+            <p>承租方与出租方对某一账期的起算日存在分歧。综合缴清先对无争议部分完成归集结清，将争议账期单独标注并附上计费依据，双方确认后再行处理，避免整笔费用被搁置。</p>
+            <div class="meta">
+              <span>处理时长：次日完成</span><span>涉及费项：3 项</span>
+            </div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <b class="num">41</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制说明</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card reveal" data-cat="biz">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=900&q=70" alt="企业财务人员汇总综合缴清清单用于统一报账" loading="lazy">
+            <span class="badge">企业报账</span>
+          </div>
+          <div class="body">
+            <h3>多账户合并后的一次统一报账</h3>
+            <p>机构名下多个账户分散在不同时期产生欠费，逐笔支付后凭证难以归集。通过综合缴清按责任人维度归并，输出一份包含全部明细与统一凭证的清单，报销核对工作量显著下降。</p>
+            <div class="meta">
+              <span>处理时长：48 小时核销</span><span>涉及费项：6 项</span>
+            </div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <b class="num">17</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制说明</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card reveal" data-cat="year">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1554224311-beee415c201f?auto=format&fit=crop&w=900&q=70" alt="跨年度欠费归集时核对多期账单的记录" loading="lazy">
+            <span class="badge">跨年归集</span>
+          </div>
+          <div class="body">
+            <h3>跨年度欠费的顺序核算与结清</h3>
+            <p>待结记录横跨两个结算年度，期间出现计价标准调整。综合缴清按期间先后顺序逐段核算，将调价差额单独列示，最终形成一段式结清结果，状态一次更新到位。</p>
+            <div class="meta">
+              <span>处理时长：约 1 个工作日</span><span>涉及费项：5 项</span>
+            </div>
+            <div class="actions">
+              <button class="act like" aria-pressed="false">👍 点赞 <b class="num">63</b></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy">🔗 复制说明</button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty" id="emptyState" hidden>没有匹配的案例，试试其他筛选条件。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 用户反馈 ========== -->
+  <section id="voices" class="reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2>办理过综合缴清的用户怎么说</h2>
+        <p>以下反馈来自实际办理综合缴清的用户记录，重点集中在流程清晰度、费用透明度和核销时效三个方面。</p>
+      </div>
+      <div class="comments">
+        <div class="comment">
+          <div class="who"><span class="avatar">陈</span><b>陈女士</b><time datetime="2026-11-18">2026-11-18</time></div>
+          <p>过户前把所有欠费合并处理，最省心的是清单会把每一项的期间写清楚，不用自己一项项对照。核销状态当天下午就更新了，整个交易没被卡住。</p>
+          <button class="reply-link" data-reply="感谢反馈，综合缴清的明细列示正是为减少反复核对而设计。">展开回复</button>
+          <p class="reply-body" hidden>感谢反馈，综合缴清的明细列示正是为减少反复核对而设计。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">周</span><b>周先生</b><time datetime="2026-11-29">2026-11-29</time></div>
+          <p>企业名下账户多，以前逐笔垫付再报销非常麻烦。这次一次归集、一张清单加一份凭证，财务那边直接通过，节省了不少时间。</p>
+          <button class="reply-link" data-reply="单位办理时建议提前准备授权材料，可以进一步缩短受理时间。">展开回复</button>
+          <p class="reply-body" hidden>单位办理时建议提前准备授权材料，可以进一步缩短受理时间。</p>
+        </div>
+        <div class="comment">
+          <div class="who"><span class="avatar">吴</span><b>吴同学</b><time datetime="2026-12-01">2026-12-01</time></div>
+          <p>退租时和房东对某个月的费用有分歧，顾问建议先结清无争议部分、争议项单独标注，这个处理方式双方都能接受，没有影响到正常交接。</p>
+          <button class="reply-link" data-reply="争议条目单独标注、不拖累整体结清进度，是综合缴清处理的常规做法。">展开回复</button>
+          <p class="reply-body" hidden>争议条目单独标注、不拖累整体结清进度，是综合缴清处理的常规做法。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAQ ========== -->
+  <section id="faq" class="alt reveal">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于综合缴清的常见问答</h2>
+        <p>以下问题整理自综合缴清受理过程中被反复询问的疑问，点击标题即可展开查看详细说明。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>综合缴清是否必须先付款才能看到明细清单？</summary>
+          <p>不需要。综合缴清在归集阶段就会生成初步合并清单，复核完成后会提供正式待确认清单。只有在清单确认之后才进入支付环节，任何金额都以确认清单为准。</p>
+        </details>
+        <details>
+          <summary>有争议的费用能不能先不缴，只结清其他部分？</summary>
+          <p>可以。综合缴清支持将争议条目单独标注并暂不纳入本次结算，无争议部分先行结清。争议条目会在后续核查完成后再确定处理方式，不影响已完成部分的核销状态。</p>
+        </details>
+        <details>
+          <summary>综合缴清完成后多久能看到已结清状态？</summary>
+          <p>常规情况下，款项到账后 48 小时内完成全部逐项核销，状态更新为已结清并生成统一电子凭证。如涉及跨期调价核算，个别条目可能顺延，服务台会提前说明。</p>
+        </details>
+        <details>
+          <summary>单位办理综合缴清能否开具统一凭证？</summary>
+          <p>可以。单位办理时在提交材料阶段一并提供开票信息，结清完成后统一凭证会按填写抬头与内容开具。凭证与合并清单一一对应，便于财务归档。</p>
+        </details>
+        <details>
+          <summary>已经逐笔缴纳过多项费用，还能再做综合缴清吗？</summary>
+          <p>可以申请结清状态复核。服务台会核对已缴纳记录与剩余待结项目，仅对尚未核销的部分生成新的合并清单，避免已缴费项被重复计算。</p>
+        </details>
+        <details>
+          <summary>综合缴清能否用于账户过户或交接前后的凭证说明？</summary>
+          <p>可以。结清凭证包含结清时点、覆盖范围与核销状态等信息，可作为过户、交接或内部报账环节的说明材料，前提是凭证内容与实际结清范围一致。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 咨询 ========== -->
+  <section id="consult">
+    <div class="wrap">
+      <div class="consult">
+        <div>
+          <span class="kicker" style="color:#ffd9b0">Consult</span>
+          <h2>预约综合缴清顾问，先核算再决定</h2>
+          <p>如果你还不确定自身情况是否需要走综合缴清，可以先提交一次核算请求。顾问会先帮你拉取待结记录、给出合并清单，再判断一次结清是否更合适。整个过程不产生必须支付的费用。</p>
+          <ul class="list-check" style="margin-top:1rem">
+            <li style="color:#cfe6ea">提交后 1 个工作日内回访</li>
+            <li style="color:#cfe6ea">先出清单，确认后再付款</li>
+            <li style="color:#cfe6ea">争议条目单独标注，不强制结清</li>
+          </ul>
+        </div>
+        <form class="form" id="consultForm" novalidate>
+          <div>
+            <label for="cName">称呼</label>
+            <input id="cName" name="name" type="text" placeholder="请输入您的称呼" required>
+          </div>
+          <div>
+            <label for="cType">办理类型</label>
+            <select id="cType" name="type">
+              <option value="个人办理">个人办理综合缴清</option>
+              <option value="单位办理">单位办理综合缴清</option>
+              <option value="跨年归集">跨年度欠费归集</option>
+              <option value="争议核查">争议条目核查</option>
+            </select>
+          </div>
+          <div>
+            <label for="cPhone">联系方式</label>
+            <input id="cPhone" name="phone" type="tel" placeholder="手机号或邮箱" required>
+          </div>
+          <button class="btn btn-primary" type="submit">提交核算请求</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <h4>综合缴清</h4>
+      <p>以归集、复核、确认、核销四个环节为核心的欠费一次性结清服务，帮助个人与单位在统一口径下完成综合缴清，并取得可查询的统一凭证。</p>
+    </div>
+    <div>
+      <h4>页面导航</h4>
+      <ul>
+        <li><a href="#overview">综合缴清概览</a></li>
+        <li><a href="#flow">办理流程</a></li>
+        <li><a href="#materials">材料清单</a></li>
+        <li><a href="#fees">费用构成</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>常见问题</h4>
+      <ul>
+        <li><a href="#faq">清单何时可看</a></li>
+        <li><a href="#faq">争议费用处理</a></li>
+        <li><a href="#faq">核销时效说明</a></li>
+        <li><a href="#faq">凭证开具范围</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与受理</h4>
+      <p>受理时间：每日 08:30—20:00<br>
+      核算回访：1 个工作日内<br>
+      电子凭证：结清后统一交付</p>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© 2026 综合缴清服务台 · 页面内容供办理参考</span>
+    <span>关键词：综合缴清 · 欠费一次缴清 · 综合缴清流程</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.zonghejiaoqing.example/#website",
+      "url":"https://www.zonghejiaoqing.example/",
+      "name":"综合缴清",
+      "inLanguage":"zh-CN",
+      "description":"综合缴清是欠费一次结清的一站式服务，提供适用情形、办理流程、材料清单、费用构成与常见问答说明。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://www.zonghejiaoqing.example/?q={search_term_string}",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.zonghejiaoqing.example/#org",
+      "name":"综合缴清服务台",
+      "url":"https://www.zonghejiaoqing.example/",
+      "description":"提供综合缴清受理、合并核算与统一凭证交付服务。"
+    },
+    {
+      "@type":"FAQPage",
+      "@id":"https://www.zonghejiaoqing.example/#faq",
+      "mainEntity":[
+        {"@type":"Question","name":"综合缴清是否必须先付款才能看到明细清单？","acceptedAnswer":{"@type":"Answer","text":"不需要。综合缴清在归集阶段会生成初步合并清单，复核后提供正式待确认清单，确认之后再进入支付环节。"}},
+        {"@type":"Question","name":"有争议的费用能不能先不缴，只结清其他部分？","acceptedAnswer":{"@type":"Answer","text":"可以。争议条目可单独标注并暂不纳入本次结算，无争议部分先行结清，不影响已完成部分的核销状态。"}},
+        {"@type":"Question","name":"综合缴清完成后多久能看到已结清状态？","acceptedAnswer":{"@type":"Answer","text":"常规情况下，款项到账后48小时内完成全部逐项核销，状态更新为已结清并生成统一电子凭证。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var navLinks = document.getElementById('navLinks');
+  var navTools = document.getElementById('navTools');
+  burger.addEventListener('click', function(){
+    var open = burger.getAttribute('aria-expanded') === 'true';
+    burger.setAttribute('aria-expanded', String(!open));
+    navLinks.classList.toggle('open', !open);
+    navTools.classList.toggle('open', !open);
+  });
+  Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(a){
+    a.addEventListener('click', function(){
+      if(window.matchMedia('(max-width:768px)').matches){
+        burger.setAttribute('aria-expanded','false');
+        navLinks.classList.remove('open');
+        navTools.classList.remove('open');
+      }
+      Array.prototype.forEach.call(navLinks.querySelectorAll('a'), function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 搜索：真实前端过滤案例卡片 */
+  function doSearch(e){
+    e.preventDefault();
+    var q = document.getElementById('searchInput').value.trim().toLowerCase();
+    var cards = document.querySelectorAll('#caseGrid .article-card');
+    if(!q){
+      toast('请输入搜索关键词');
+      return false;
+    }
+    var hit = 0;
+    Array.prototype.forEach.call(cards, function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    document.getElementById('emptyState').hidden = hit !== 0;
+    document.getElementById('filterHint').textContent = '搜索到 ' + hit + ' 条案例';
+    if(hit) toast('已筛选出 ' + hit + ' 条相关案例');
+    else toast('未找到匹配的案例，可尝试其他关键词');
+    document.getElementById('cases').scrollIntoView({behavior:'smooth'});
+    return false;
+  }
+  window.doSearch = doSearch;
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var emptyState = document.getElementById('emptyState');
+  var filterHint = document.getElementById('filterHint');
+  Array.prototype.forEach.call(chips, function(chip){
+    chip.addEventListener('click', function(){
+      Array.prototype.forEach.call(chips, function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var cards = document.querySelectorAll('#caseGrid .article-card');
+      var count = 0;
+      Array.prototype.forEach.call(cards, function(card){
+        var show = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) count++;
+      });
+      emptyState.hidden = count !== 0;
+      filterHint.textContent = count ? '共 ' + count + ' 条案例' : '无匹配案例';
+    });
+  });
+
+  /* 点赞 */
+  Array.prototype.forEach.call(document.querySelectorAll('.act.like'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var num = btn.querySelector('.num');
+      var val = parseInt(num.textContent, 10);
+      num.textContent = pressed ? val - 1 : val + 1;
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.classList.toggle('liked', !pressed);
+      btn.firstChild.textContent = pressed ? '👍 点赞 ' : '👍 已赞 ';
+      toast(pressed ? '已取消点赞' : '感谢点赞');
+    });
+  });
+
+  /* 收藏 */
+  Array.prototype.forEach.call(document.querySelectorAll('.act.save'), function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      btn.setAttribute('aria-pressed', String(!pressed));
+      btn.classList.toggle('saved', !pressed);
+      btn.textContent = !pressed ? '★ 已收藏' : '☆ 收藏';
+      toast(!pressed ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* 复制说明 */
+  Array.prototype.forEach.call(document.querySelectorAll('.act.copy'), function(btn){
+    btn.addEventListener('click', function(){
+      var card = btn.closest('.article-card');
+      var title = card ? card.querySelector('h3').textContent : '综合缴清';
+      var text = title + ' — 综合缴清案例说明';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){ toast('已复制到剪贴板'); }, function(){ toast('复制失败，请手动选择'); });
+      }else{
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try{ document.execCommand('copy'); toast('已复制到剪贴板'); }catch(err){ toast('复制失败，请手动选择'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 评论展开 */
+  Array.prototype.forEach.call(document.querySelectorAll('.reply-link'), function(btn){
+    btn.addEventListener('click', function(){
+      var body = btn.parentNode.querySelector('.reply-body');
+      if(!body) return;
+      var hidden = body.hasAttribute('hidden');
+      if(hidden){
+        body.removeAttribute('hidden');
+        btn.textContent = '收起回复';
+      }else{
+        body.setAttribute('hidden','');
+        btn.textContent = '展开回复';
+      }
+    });
+  });
+
+  /* 咨询表单 */
+  var form = document.getElementById('consultForm');
+  var formMsg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim();
+    var phone = document.getElementById('cPhone').value.trim();
+    if(!name || !phone){
+      formMsg.textContent = '请填写称呼与联系方式，我们才能安排回访。';
+      return;
+    }
+    formMsg.textContent = '已收到您的核算请求，顾问将在 1 个工作日内与您联系。';
+    toast('核算请求已提交');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 滚动入场动画 */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.12});
+    Array.prototype.forEach.call(reveals, function(el){ io.observe(el); });
+  }else{
+    Array.prototype.forEach.call(reveals, function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
